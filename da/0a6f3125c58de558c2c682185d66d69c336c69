@@ -1,0 +1,25 @@
+src/lib.rs
+  s_1edc86e3263984::t_48f34bbe344bca 2932-2941,2975-2978
+  s_1edc86e3263984::t_5993b8f77feeaa 2721-2760,2792-2799,2895-2931,2942-2974,2979-2984
+  s_1edc86e3263984::t_b30e92b4e8bf94 2985
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "da0a6f3125c58de558c2c682185d66d69c336c69",
+  "prompts": {},
+  "sessions": {
+    "s_1edc86e3263984": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a243cb-c520-7792-a209-efebc104c6f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zzt <zengzetang.zzt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_48f34bbe344bca": 30,
+    "t_5993b8f77feeaa": 29
+  }
+}
